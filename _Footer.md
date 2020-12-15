@@ -7,3 +7,4 @@
 3. [Getting Started](https://github.com/deytah/airtable-app-mapbox/wiki/Getting-Started)
    - Configure App Settings
    - Format your Geometry
+4. [Limitations and Restrictions](https://github.com/deytah/airtable-app-mapbox/wiki/Limitations-and-Restrictions)
