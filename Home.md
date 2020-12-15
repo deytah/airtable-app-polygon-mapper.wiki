@@ -9,9 +9,3 @@ In View Mode, the app allows you to filter your GeoJSON geometry with Views and 
 Please note that you will need a working Mapbox Public Access Token to use this app.
 
 This Wiki covers requirements to run the app, how to install it as a Custom App, working with GeoJSON geometry, and more. Use the Table of Contents to navigate through the documentation.
-
-### Questions, Feedback, and Issues
-
-- Use [Discussions](https://github.com/deytah/airtable-app-mapbox/discussions) for questions and support.
-- For reproducible bugs, [create an Issue](https://github.com/deytah/airtable-app-mapbox/issues/new/choose) using the "Bug Report" template, if one _does not_ already exist. Be sure to include how to reproduce your issue!
-- For feature suggestions, [create an Issue](https://github.com/deytah/airtable-app-mapbox/issues/new/choose) using the "Feature Request" template.
