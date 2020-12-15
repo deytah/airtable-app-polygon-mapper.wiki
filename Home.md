@@ -1,4 +1,4 @@
-## Polymapper
+## Polygon Mapper
 
 **_Display and edit GeoJSON geometry in Airtable_**
 
